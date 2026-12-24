@@ -22,9 +22,8 @@ Mathematical Modeling
 The mathematical foundation of ResonanceLab is documented in a separate technical report.
 
 The report includes the theoretical explanation and mathematical derivations of the coupled resonant circuit, mutual inductance, resonance behavior, and related equations used in the simulation.
-
-Author: Sahar
-
+Note:The mathematical model and theoretical derivations are provided in the PDF file included in this repository.
+Author of Mathematical Model:
 Technologies Used
 
 - Python
@@ -46,7 +45,7 @@ Team Contributions
 
 This project was developed collaboratively.
 
-Sahar:
+Sahar Mohamed:
 
 - Mathematical modeling and theoretical derivations.
 - Core simulation functions.
