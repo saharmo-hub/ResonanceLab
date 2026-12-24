@@ -1,0 +1,70 @@
+ResonanceLab – Wireless Power Transfer Simulator
+
+Project Overview
+
+ResonanceLab is a Python-based simulation tool designed to analyze a Wireless Power Transfer (WPT) system using two magnetically coupled resonant coils.
+
+The simulator allows users to investigate the behavior of the coupled circuit over a selected frequency range and evaluate its power transfer performance.
+
+Project Features
+
+- Mathematical modeling of magnetically coupled resonant circuits.
+- Calculation of mutual inductance and resonance frequency.
+- Frequency sweep analysis.
+- Primary and secondary current calculations.
+- Input power and output power calculations.
+- Power losses and efficiency evaluation.
+- Graphical visualization of simulation results.
+- Circuit parameter input and simulation result storage.
+
+Mathematical Modeling
+
+The mathematical foundation of ResonanceLab is documented in a separate technical report.
+
+The report includes the theoretical explanation and mathematical derivations of the coupled resonant circuit, mutual inductance, resonance behavior, and related equations used in the simulation.
+
+Author: Sahar
+
+"Read the Mathematical Model – WPT_Mathematical_Model_Sahar.pdf" (WPT_Mathematical_Model_Sahar.pdf)
+
+Technologies Used
+
+- Python
+- NumPy
+- Tkinter
+- Matplotlib
+
+Project Structure
+
+- "main.py": Main program entry point.
+- "functions.py": Core mathematical and simulation functions.
+- "GUI.py": Graphical user interface.
+- "test_functions.py": Function testing.
+- "circuit": Example circuit input file.
+- "simulation_results": Simulation output file.
+- "WPT_Mathematical_Model_Sahar.pdf": Mathematical model and theoretical derivations.
+
+Team Contributions
+
+This project was developed collaboratively.
+
+Sahar:
+
+- Mathematical modeling and theoretical derivations.
+- Core simulation functions.
+- Frequency sweep and optimization calculations.
+- Project documentation.
+
+Gana Wael:
+
+- Graphical user interface development.
+
+Running the Project
+
+Install the required Python libraries, then run the main program using Python.
+
+Refer to the source files for the implementation details.
+
+Project Purpose
+
+This project represents an exploration of resonant Wireless Power Transfer systems and the application of mathematical modeling and Python programming to engineering simulation.
